@@ -5,7 +5,7 @@ implemented by:
 
 | Component | Versions |
 |---|---|
-| `open-acn` Python package (formerly `acn-standard`) | `0.1.x`, `0.2.x` |
+| `open-acn` Python package | `0.1.x`, `0.2.x` |
 | `open-acn` TypeScript SDK | `0.1.x` |
 | ACN Cloud | built on `open-acn` `0.2.x` |
 
